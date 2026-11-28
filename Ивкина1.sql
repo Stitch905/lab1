@@ -1,19 +1,19 @@
-CREATE TABLE Депо (
-    номер_депо SERIAL PRIMARY KEY,
-    название VARCHAR(100) NOT NULL,
-    количество_парковочных_мест INT NOT NULL,
-    количество_ремонтных_мест INT NOT NULL,
-    адрес TEXT NOT NULL,
-    контактный_телефон VARCHAR(20)
+CREATE TABLE Depo (
+    depo_id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    parking_spots INT NOT NULL,
+    repair_spots INT NOT NULL,
+    adres TEXT NOT NULL,
+    contact_phone VARCHAR(20)
 );
 
-CREATE TABLE Пути (
-    номер_депо INT NOT NULL,
-    номер_пути INT NOT NULL,
-    назначение VARCHAR(100) NOT NULL,
-    длина_пути NUMERIC(6,2) NOT NULL,
-    путь_свободен BOOLEAN NOT NULL,
-    путь_электрифицирован BOOLEAN NOT NULL,
-    PRIMARY KEY (номер_депо, номер_пути),
-    FOREIGN KEY (номер_депо) REFERENCES Депо(номер_депо) ON UPDATE CASCADE ON DELETE CASCADE
+CREATE TABLE Tracks (
+    depo_id INT NOT NULL,
+    track_number INT NOT NULL,
+    purpose VARCHAR(100) NOT NULL,
+    track_length NUMERIC(6,2) NOT NULL,
+    is_free BOOLEAN NOT NULL,
+    is_electrified BOOLEAN NOT NULL,
+    PRIMARY KEY (depo_id, track_number),
+    FOREIGN KEY (depo_id) REFERENCES Depo(depo_id) ON UPDATE CASCADE ON DELETE CASCADE
 );
