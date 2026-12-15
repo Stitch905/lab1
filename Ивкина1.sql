@@ -15,5 +15,7 @@ CREATE TABLE Tracks (
     is_free BOOLEAN NOT NULL,
     is_electrified BOOLEAN NOT NULL,
     PRIMARY KEY (depo_id, track_number),
-    FOREIGN KEY (depo_id) REFERENCES Depo(depo_id) ON UPDATE CASCADE ON DELETE CASCADE
+    FOREIGN KEY (depo_id) REFERENCES Depo(depo_id)
+        ON UPDATE CASCADE
+        ON DELETE CASCADE
 );
