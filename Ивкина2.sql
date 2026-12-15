@@ -1,4 +1,4 @@
-NSERT INTO Depo (name, parking_spots, repair_spots, adres, contact_phone) VALUES
+INSERT INTO Depo (name, parking_spots, repair_spots, adres, contact_phone) VALUES
 ('Краснопресненское депо', 30, 5, 'ул. Ленина, 1', '+7(999)111-11-11'),
 ('Депо 2', 25, 4, 'ул. Гагарина, 15', '+7(999)222-22-22'),
 ('Депо 3', 40, 8, 'ул. Мира, 42', '+7(999)333-33-33'),
